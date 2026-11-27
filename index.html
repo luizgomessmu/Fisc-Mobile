@@ -4,7 +4,7 @@
         <head>
             <meta charset="utf-8" />
             <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-            <title>FiscObras GPS - 13/11/2026</title>
+            <title>FiscObras GPS - 27/11/2026</title>
             <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
             <style>
                 body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
@@ -86,7 +86,7 @@
         </head>
         <body>
             <div class="info-banner">
-                <b>Rota:</b> 13/11/2026 | 4 locais
+                <b>Rota:</b> 27/11/2026 | 7 locais
             </div>
             <button class="btn-gps" onclick="clicouNoBotao()">🧭</button>
             <div id="map"></div>
@@ -109,12 +109,12 @@
                     shadowSize: [41, 41]
                 });
 
-                const dados = [{"id": "f85e8a09-28cb-4d68-9232-095cdda968a5", "lat": -22.935928849725318, "lon": -43.026585900438135, "logradouro": "FERDINANDO OGNIBENI", "quadra": "219", "lote": "34", "inscricao": "2013701108", "processo": "9900105481/2024", "obs_proc": "Aceite agendado para o dia 13/11/2026"}, {"id": "0444e101-c0c6-4d6a-addd-90530f530a37", "lat": -22.933051265731105, "lon": -43.022097511473504, "logradouro": "ROBERTO C DE MIRANDA,TNR", "quadra": "76", "lote": "10", "inscricao": "2013170322", "processo": "9900000258/2024", "obs_proc": "Verificar status da obra. Intimar para renovar licen\u00e7a de obras. Intima\u00e7\u00e3o no tal\u00e3o 37871."}, {"id": "acdeacff-bfc9-4bab-ab84-b151cb5de4a3", "lat": -22.92569045597955, "lon": -43.01905584796475, "logradouro": "JOSE CORTES JUNIOR", "quadra": "93", "lote": "11", "inscricao": "2013540195", "processo": "9900071031/2024", "obs_proc": "Verificar status da obra. Intimar para renovar licen\u00e7a de obras. Intima\u00e7\u00e3o no tal\u00e3o 37872."}, {"id": "10bb75a1-0969-4405-9b16-5063a6f1d66c", "lat": -22.918980844204548, "lon": -43.011557076078134, "logradouro": "1 (UBA 2)", "quadra": "8", "lote": "32", "inscricao": "2010071930", "processo": "9900118400/2024", "obs_proc": "Verificar status da obra. Intimar para renovar licen\u00e7a de obras. Propriet\u00e1rio Jo\u00e3o Radaeli. Intima\u00e7\u00e3o no tal\u00e3o 37873."}];
+                const dados = [{"id": "8959db09-09a7-406d-930d-b745288c7559", "lat": -22.925492351302, "lon": -43.00893669101262, "logradouro": "JOAO R DE OLIVEIRA,DEP", "quadra": "6", "lote": "18", "inscricao": "2022150150", "processo": "80/4522/2023", "obs_proc": "[A\u00c7\u00c3O FISCAL]Verificar se o local funciona como com\u00e9rcio. Caso positivo, deixar intima\u00e7\u00e3o lavrada no tal\u00e3o 37875."}, {"id": "c1e9ccd1-b277-4bd7-a546-1efab985f608", "lat": -22.926406376675313, "lon": -43.02063133721026, "logradouro": "Av das Esmeraldas, 666", "quadra": "99", "lote": "5", "inscricao": "2013520470", "processo": "9900011431/2025", "obs_proc": ""}, {"id": "a0f940a4-2b04-4ea1-b9e5-c1a1e0ff35de", "lat": -22.931836977052267, "lon": -43.01511727909852, "logradouro": "Rua professora Romana Gon\u00e7alves, 3885", "quadra": "36", "lote": "2", "inscricao": "2021860240", "processo": "9900006194/2025", "obs_proc": ""}, {"id": "c51d85a2-f60b-4d8c-bd0a-989714d142b5", "lat": -22.933769654990183, "lon": -43.027297765620375, "logradouro": "Rua Jos\u00e9 Bittencourt, 339 (Quadra 18, Lote 1A11)", "quadra": "18", "lote": "16", "inscricao": "2013680032", "processo": "9900018274/2024", "obs_proc": ""}, {"id": "d64ccfde-61e3-4044-9ae0-dd1dd5c326f0", "lat": -22.96728760459505, "lon": -43.04492671039657, "logradouro": "Alameda Otto Ribeiro Sobral - Restaurante Laguna", "quadra": "3", "lote": "12", "inscricao": "2010090230", "processo": "NIT-050122/002134/2026", "obs_proc": "[9900107966/2024][N\u00ba no BIC e nome da rua n\u00e3o bate com n\u00famero no local / planta de localiza\u00e7\u00e3o]Verificar se ainda existem obras em andamento. Caso positivo, tomar as precau\u00e7\u00f5es. Caso negativo, intimar para apresentar licen\u00e7a para execu\u00e7\u00e3o das atividades de conten\u00e7\u00e3o de solos bem como da prova de legalidade da constru\u00e7\u00e3o."}, {"id": "12e876a8-7655-4348-b0f9-27c124e7c0b8", "lat": -22.943213058761405, "lon": -43.043515613816, "logradouro": "Rua Jornalista Ary Guanabara", "quadra": "", "lote": "47", "inscricao": "2014630137", "processo": "NIT-050122/001368/2026", "obs_proc": "***Apenas para lembrar*** Encaminhar ao fiscal da \u00e1rea de Santo Ant\u00f4nio."}, {"id": "eddb80e6-0fa8-4eb9-8313-aefdbf704946", "lat": -22.94382066260656, "lon": -43.02716361027231, "logradouro": "Ulisses de oliveira Madruga, Lote 18, Qd", "quadra": "69", "lote": "18", "inscricao": "2020990507", "processo": "NIT-050122/002116/2026", "obs_proc": "[9900216120/2025] [Multa no tal\u00e3o 6405] Verificar se a obra est\u00e1 paralisada e se fez apenas as modifica\u00e7\u00f5es de urg\u00eancia solicitadas por e-mail."}];
                 const bounds = [];
                 
                 // Objetos para armazenar referências aos marcadores e estados (check + anotações)
                 const markersObj = {};
-                const storageKey = "fiscobras_rota_" + "13/11/2026";
+                const storageKey = "fiscobras_rota_" + "27/11/2026";
                 let estadoItens = {};
 
                 // Tenta recuperar anotações e checks salvos anteriormente no navegador
